@@ -4,10 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Md Hedayatullah Maktoomi – Ph.D. Dissertation</title>
+<meta name="description" content="Ph.D. dissertation of Md Hedayatullah Maktoomi, University of California, Irvine, 2026: Broadband CMOS Power Amplifiers and Efficient Printed Circuit Antennas for D-Band Wireless Systems. Abstract and full-text PDF.">
+<link rel="canonical" href="https://hedayat621.github.io/">
 
-<!-- Google Scholar reads these tags to identify the work and find the PDF.
-     CHANGE ONE THING: replace hedayat621.github.io below with your real address,
-     for example  https://yourname.github.io  (keep the file name after it). -->
+<!-- Google Scholar reads these tags to identify the work and to find the PDF.
+     The PDF address must be the full address of the file in this same folder. -->
 <meta name="citation_title" content="Broadband CMOS Power Amplifiers and Efficient Printed Circuit Antennas for D-Band Wireless Systems">
 <meta name="citation_author" content="Maktoomi, Md Hedayatullah">
 <meta name="citation_publication_date" content="2026">
@@ -23,15 +24,20 @@
          font:17px/1.6 Georgia, "Times New Roman", serif; }
   main { max-width:720px; margin:0 auto; padding:56px 20px 72px; }
   h1 { font-size:1.55rem; line-height:1.3; margin:0 0 .6rem; }
+  h2 { font-family:system-ui, sans-serif; font-size:.8rem; font-weight:600; color:var(--muted);
+       letter-spacing:.04em; text-transform:uppercase; margin:2rem 0 .5rem;
+       border-top:1px solid var(--line); padding-top:1.2rem; }
   .who { font-size:1.1rem; margin:0; }
-  .meta { color:var(--muted); margin:.2rem 0 1.6rem; }
+  .meta { color:var(--muted); margin:.2rem 0 1.2rem; }
   .pdf { display:inline-block; padding:.55rem 1rem; border:1px solid var(--link);
          border-radius:6px; color:var(--link); text-decoration:none;
          font-family:system-ui, sans-serif; font-size:.95rem; }
   .pdf:hover { background:var(--link); color:var(--bg); }
+  .abstract p { margin:0 0 .9rem; }
   dl { margin:2rem 0 0; border-top:1px solid var(--line); padding-top:1.2rem; }
   dt { color:var(--muted); font-family:system-ui, sans-serif; font-size:.8rem;
        letter-spacing:.04em; text-transform:uppercase; margin-top:.9rem; }
+  dt:first-child { margin-top:0; }
   dd { margin:.15rem 0 0; }
   a { color:var(--link); }
   .note { color:var(--muted); font-size:.9rem; margin-top:2.2rem;
@@ -45,6 +51,54 @@
   <p class="meta">Ph.D. dissertation, Electrical Engineering, University of California, Irvine, 2026</p>
 
   <a class="pdf" href="Maktoomi_PhD_Dissertation_2026.pdf">Download the dissertation (PDF, 4.6 MB)</a>
+
+  <h2>Abstract</h2>
+  <div class="abstract">
+    <p>The D-band (110–170 GHz) offers contiguous bandwidth that makes backhaul links exceeding
+    100 Gb/s attainable and enables sub-millimeter-resolution imaging and centimeter-resolution
+    radar. Complementary metal-oxide-semiconductor (CMOS) technology is an attractive platform
+    for these transmitters because it enables monolithic integration of the analog front end,
+    digital baseband, and control circuitry on a low-cost die.</p>
+
+    <p>The first part of this dissertation introduces the design challenges of broadband D-band
+    transmitters. At D-band frequencies, CMOS transistors operate near half of their maximum
+    oscillation frequency, where available gain degrades rapidly, while their low breakdown
+    voltage limits the saturated output power of a single-stage amplifier. Meanwhile, the antenna
+    must maintain impedance matching over a wide bandwidth. Consequently, the communication
+    range depends on both power amplifier (PA) output power and antenna gain.</p>
+
+    <p>The second part of this dissertation presents a three-stage broadband D-band PA fabricated
+    in 65-nm bulk CMOS. A device-centric power model for cascode PA stages, incorporating
+    mobility-induced transconductance compression, shows that maximum output power is
+    achieved when the common-gate device is larger than the common-source device. Based
+    on this observation, an enhanced power current-reuse cascode (EPCRC) stage is proposed,
+    where a third transistor reuses the excess current from the device size mismatch while
+    improving power gain. To overcome the bandwidth limitation of conventional combiners with
+    large impedance transformation ratios, a four-way slotline-based dual-coupled differential
+    power combiner (DCDPC) is proposed. The PA achieves 19-dBm peak saturated output
+    power, 15.3-dB peak gain, 5.3% power-added efficiency (PAE), and a 32.8-GHz 3-dB
+    bandwidth from 110–142 GHz within 0.99 × 0.48 mm<sup>2</sup>, with an error vector magnitude (EVM)
+    of −21 dB or better up to 1024-quadrature amplitude modulation (1024-QAM).</p>
+
+    <p>In the third part of this dissertation, two wideband antennas on a flexible printed circuit
+    (FPC) are presented for the WR-08 band (90–140 GHz). Conventional aperture-coupled
+    stacked-patch (ACSP) designs fail to reach a large bandwidth here, and feedline-induced
+    surface waves reduce the radiation efficiency at several resonances. A two-section wideband
+    distributed network (TWBDN) therefore matches the input port to the slot aperture, a
+    TWBDN matched stacked patch (TMSP) network based on constant voltage standing wave
+    ratio (VSWR) circles extends it to the patches. A methodology to suppress the surface
+    waves around the feedline through via arrays is studied, and a low-loss ground-signal-ground
+    (GSG) transition facilitates measurement. The fabricated antenna measures a 7.95-dBi peak
+    gain and S<sub>11</sub> at or below −10 dB from 90 to 128.5 GHz. The surface waves launched by
+    the radiating patches themselves, however, remain and limit the gain. A cavity-backed
+    ACSP (CB-ACSP) is therefore proposed, in which one via-wall cavity confines these waves
+    and a second cavity intercepts the leakage admitted by the FPC minimum via spacing. The
+    measured CB-ACSP covers 91.5–134 GHz below −10 dB, a 37.7% fractional bandwidth—the
+    highest reported among off-chip antennas above 100 GHz—with a peak gain of 8.1 dBi.</p>
+
+    <p>These results together establish heterogeneous integration of CMOS circuits with flexible
+    antennas as a low-cost path to broadband high-power D-band transmitters.</p>
+  </div>
 
   <dl>
     <dt>Committee</dt>
